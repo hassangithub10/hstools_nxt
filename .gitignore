@@ -1,0 +1,51 @@
+# Dependencies
+/node_modules
+/.pnp
+.pnp.js
+.yarn/install-state.gz
+
+# Testing
+/coverage
+
+# Next.js build output
+/.next/
+/out/
+
+# Production build outputs
+/build
+/dist
+
+# Temporary Storage & User Uploads (Strictly Isolated & Ephemeral)
+/storage/temp/*
+!/storage/temp/.gitkeep
+
+# Environment variables & local secrets (Never commit!)
+.env
+.env.*
+!.env.example
+.env*.local
+.env.production
+.env.staging
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# OS and Editor metadata
+.DS_Store
+*.pem
+Thumbs.db
+.idea/
+.vscode/
+.github/*
+.history
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+*db.sqlite
+**.sql
+*.metadata
+*.md
+
